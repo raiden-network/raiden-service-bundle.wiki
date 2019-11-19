@@ -1,7 +1,7 @@
 ### About this repository
 
 - This repository contains circleCI build automation and a `docker-compose.yml` environment to run the `raiden-service-bundle` stack.
-- The images for build/* reside at https://hub.docker.com/r/raidennetwork/raiden-services-bundle
+- The images for `build/*` reside at https://hub.docker.com/r/raidennetwork/raiden-services-bundle
 - The `docker-compose.yml` recipe exclusively uses the `image:` keyword instead of doing a `build:` from local files.
 - Building the docker images happens on CircleCI
 
