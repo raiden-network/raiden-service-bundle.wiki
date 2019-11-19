@@ -18,6 +18,8 @@ The versioning for docker build tags the images as:
 
 Releases must be properly tagged, so that tagged images can be built on CI.
 
+### Version maintenance
+
 Version maintenance happens in two places:
 
 - The file `BUILD_VERSIONS` controls the software versions for the docker images that are built by CircleCI. Upgrading e.g. the `SYNAPSE_VERSION` should happen through a change to this file and a consecutive PR/release.
