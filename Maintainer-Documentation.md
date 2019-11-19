@@ -14,7 +14,8 @@ Releases of this repository ("RELEASE_GIT_TAG") follow the form `YYYY.MM.N`, whe
 
 The versioning for docker build tags the images as: 
 - `raidennetwork/raiden-services-bundle:{$TAG}`, where 
-- `${TAG}` is of the form `${RELEASE_GIT_TAG}_${SERVICE_NAME}` or `nightly_${SERVICE_NAME}`.
+- `${TAG}` is of the form `${RELEASE_GIT_TAG}_${SERVICE_NAME}` for proper **tagged** releases
+- or `nightly_${SERVICE_NAME}` for builds from `develop`.
 
 Releases must be properly tagged, so that tagged images can be built on CI.
 
