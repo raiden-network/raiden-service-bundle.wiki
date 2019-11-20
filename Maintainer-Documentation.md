@@ -46,3 +46,12 @@ x-versions:
     image: python:3
 # /versions
 ```
+
+## Creating releases
+
+  1. Prior to releasing, create a branch for the release PR.
+  2. In this branch, adjust all image tags to the expected version.
+  3. Run `bump2version <part>`.
+  4. `git push <yourremote> && git push --tags <yourremote>`.
+  5. Create a PR for review.
+  6. After review, when merging, make sure to use a `merge commit` back into `master` (otherwise the release tag will not appear in the upstream repository).
