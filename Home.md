@@ -1,1 +1,1 @@
-Welcome to the raiden-service-bundle wiki!
+[Maintainer Documentation](https://github.com/raiden-network/raiden-service-bundle/wiki/Maintainer-Documentation)
